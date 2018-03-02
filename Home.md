@@ -37,5 +37,15 @@ Antes de crear la cuenta gratuita de Azure visite la siguiente página para más
 [Cuenta Gratuita Azure](https://azure.microsoft.com/es-mx/free/).
 Una vez creada su cuenta en Azure, accederemos al portal de nuestra cuenta Azure([Portal Azure](https://portal.azure.com/)). En la barra de busqueda de Recursos, Servicios y Documentos que se encuentra en la parte superior de la página, escribimos Bot Services y seleccionamos el resultado que aparece la sección de servicios.
 ![Busqueda de Bot Services](https://user-images.githubusercontent.com/11741780/36924137-1fcc5a4c-1e33-11e8-8934-43b18d33ea7e.png)
-Nos aparecerá un menú con tres servicios, seleccionamos la opción de Bot Channels Registration.
-![Servicios disponibles](https://user-images.githubusercontent.com/11741780/36924353-e3a4f0f0-1e33-11e8-9aac-89deffc35a1e.png)
+Nos aparecerá un menú con tres servicios, seleccionamos la opción de Bot Channels Registration y damos clic en Crear.
+![Servicios disponibles](https://user-images.githubusercontent.com/11741780/36924353-e3a4f0f0-1e33-11e8-9aac-89deffc35a1e.png) <br>
+Ahora ingresamos los siguientes datos para nuestra aplicación. 
+1. Introducimos el nombre de nuestro Bot.
+2. Seleccionamos nuestra subscriptción (Free Trial).
+3. Seleccionamos la opción de "crear nuevo" en Grupo de Recursos.
+4. La ubicación es la misma que la mostrada en la imágen de abajo.
+5. Es importante seleccionar el plan de tarifa de precios gratuita (F0 10k Premium messages).
+6. Dejamos el espacio de punto de conexión de mensajería vacio ya que aun no subimos nuestro bot a Heroku.
+7. Desactivamos Application Insights.
+8. Finalmente dejamos la opcion de "Autocreate App ID and Password".
+![Configuración del Bot](https://user-images.githubusercontent.com/11741780/36924750-833b57e8-1e35-11e8-8785-9bc838716b09.png)
