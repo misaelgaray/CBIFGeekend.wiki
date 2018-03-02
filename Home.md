@@ -12,9 +12,12 @@ _Modificar la versión de Node.js en package.json_ <br>
 
 Instale las dependencias del proyecto.
 
-_Instalar dependencias_
-`user>npm install`
+_Instalar dependencias_<br>
+`user>npm install`<br>
 
 Cree un archivo .env dentro de la carpeta raiz del proyecto y agregue los siguientes valores.
-´´
+_Variables de .env_<br>
+´APP_ID = ID DE APLICACION EN AZURE
+APP_PASSWORD = LLAVE SECRETA DE APLICACION EN AZURE
+´
 
