@@ -4,7 +4,7 @@
 Antes de realizar la instalación de dependencias del proyecto verifique su versión de Node.js y agreguela a package.json.
 
 _Verificar versión de Node.js_ <br>
-```bash
+```shell
 user>node --version
 ```
 
@@ -18,9 +18,9 @@ _Modificar la versión de Node.js en package.json_ <br>
 Instale las dependencias del proyecto.
 
 _Instalar dependencias_<br>
-`
+```shell
 user>npm install
-` <br>
+```
 
 Cree un archivo .env dentro de la carpeta raiz del proyecto y agregue los siguientes valores.
 _Variables de .env_<br>
