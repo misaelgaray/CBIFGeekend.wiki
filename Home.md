@@ -24,11 +24,8 @@ user>npm install
 
 Cree un archivo .env dentro de la carpeta raiz del proyecto y agregue los siguientes valores.
 _Variables de .env_<br>
-`javascript
+```javascript
 APP_ID = ID DE APLICACION EN AZURE
 APP_PASSWORD = LLAVE SECRETA DE APLICACION EN AZURE
-`
-```python
-s = "Python syntax highlighting"
-print s
 ```
+
