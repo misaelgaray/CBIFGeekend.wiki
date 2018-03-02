@@ -35,6 +35,10 @@ Existen dos opciones al momento de crear una cuenta en Azure. Podemos crear una 
 #### Crear cuenta trial.
 Antes de crear la cuenta gratuita de Azure visite la siguiente página para más información 
 [Cuenta Gratuita Azure](https://azure.microsoft.com/es-mx/free/).
+#### Crear una cuenta como estudiante.
+Pronto.....
+
+### Registrar nuestro bot en Azure.
 Una vez creada su cuenta en Azure, accederemos al portal de nuestra cuenta Azure([Portal Azure](https://portal.azure.com/)). En la barra de busqueda de Recursos, Servicios y Documentos que se encuentra en la parte superior de la página, escribimos Bot Services y seleccionamos el resultado que aparece la sección de servicios.
 ![Busqueda de Bot Services](https://user-images.githubusercontent.com/11741780/36924137-1fcc5a4c-1e33-11e8-8934-43b18d33ea7e.png)
 Nos aparecerá un menú con tres servicios, seleccionamos la opción de Bot Channels Registration y damos clic en Crear.
