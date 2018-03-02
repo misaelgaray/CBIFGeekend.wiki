@@ -9,23 +9,23 @@ user>node --version
 `<br><br>
 
 _Modificar la versión de Node.js en package.json_ <br>
-```javascript
+`javascript
 "engines":{
   	"node": "6.11.0" //<---Versión de Node.js
 },
-``` <br>
+` <br>
 
 Instale las dependencias del proyecto.
 
 _Instalar dependencias_<br>
-```javascript
+`javascript
 user>npm install
-``` <br>
+` <br>
 
 Cree un archivo .env dentro de la carpeta raiz del proyecto y agregue los siguientes valores.
 _Variables de .env_<br>
-```javascript
+`javascript
 APP_ID = ID DE APLICACION EN AZURE
 APP_PASSWORD = LLAVE SECRETA DE APLICACION EN AZURE
-```
+`
 
