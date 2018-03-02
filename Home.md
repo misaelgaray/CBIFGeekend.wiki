@@ -1,4 +1,11 @@
 # Crea un bot inteligente para Facebook.
 
-## Contenido. 
-En este repositorio se encuentra todo el código relacionado al taller. En los siguientes días se estará agregando  información como. Manual de instalación, Repositorio de la presentación e implementación del bot en Heroku, Azure y eventualmente Facebook.
+## Instalación del Proyecto. 
+Antes de realizar la instalación de dependencias del proyecto verifique su versión de Node.js y agreguela a package.json.
+
+_Verificar versón de Node.js_
+`node --version`
+_Modificar la versión de Node.js en package.json
+
+
+
