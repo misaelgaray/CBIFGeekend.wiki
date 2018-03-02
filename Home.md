@@ -28,4 +28,7 @@ _Variables de .env_<br>
 APP_ID = ID DE APLICACION EN AZURE
 APP_PASSWORD = LLAVE SECRETA DE APLICACION EN AZURE
 `
-
+```python
+s = "Python syntax highlighting"
+print s
+```
