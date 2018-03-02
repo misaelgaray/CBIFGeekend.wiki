@@ -13,7 +13,7 @@ _Modificar la versión de Node.js en package.json_ <br>
 "engines":{
   	"node": "6.11.0" //<---Versión de Node.js
 },
-``` <br>
+```
 
 Instale las dependencias del proyecto.
 
