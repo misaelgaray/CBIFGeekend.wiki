@@ -4,7 +4,7 @@
 Antes de realizar la instalación de dependencias del proyecto verifique su versión de Node.js y agreguela a package.json.
 
 _Verificar versión de Node.js_ <br>
-```javascript
+```shell
 user>node --version
 ``` <br><br>
 
