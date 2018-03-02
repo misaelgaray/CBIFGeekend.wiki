@@ -9,16 +9,16 @@ user>node --version
 ` <br><br>
 
 _Modificar la versión de Node.js en package.json_ <br>
-`javascript
+```javascript
 "engines":{
   	"node": "6.11.0" //<---Versión de Node.js
 },
-` <br>
+``` <br>
 
 Instale las dependencias del proyecto.
 
 _Instalar dependencias_<br>
-`javascript
+`
 user>npm install
 ` <br>
 
